@@ -7,8 +7,6 @@ class Solution {
                 x=x+1;
                 nums[x]=nums[i];
             }
-            
-            
         }
         return x+1;
     }
