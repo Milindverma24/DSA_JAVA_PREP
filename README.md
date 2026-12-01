@@ -69,6 +69,7 @@ Goals
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -121,6 +122,7 @@ Goals
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0125-valid-palindrome) |
@@ -190,4 +192,8 @@ Goals
 | [0021-merge-two-sorted-lists](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0234-palindrome-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
