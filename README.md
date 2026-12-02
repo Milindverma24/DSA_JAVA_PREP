@@ -35,6 +35,7 @@ Goals
 | [0217-contains-duplicate](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0349-intersection-of-two-arrays) |
 | [0867-transpose-matrix](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0867-transpose-matrix) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -56,6 +57,7 @@ Goals
 | [0283-move-zeroes](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0345-reverse-vowels-of-a-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0349-intersection-of-two-arrays) |
 | [0541-reverse-string-ii](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0876-middle-of-the-linked-list) |
@@ -89,6 +91,7 @@ Goals
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -108,6 +111,7 @@ Goals
 | [0217-contains-duplicate](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0349-intersection-of-two-arrays) |
 ## Simulation
 |  |
 | ------- |
@@ -121,6 +125,7 @@ Goals
 | [0217-contains-duplicate](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0349-intersection-of-two-arrays) |
 ## Matrix
 |  |
 | ------- |
