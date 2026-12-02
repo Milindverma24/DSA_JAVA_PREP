@@ -28,6 +28,7 @@ Goals
 | [0074-search-a-2d-matrix](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0268-missing-number) |
@@ -67,6 +68,7 @@ Goals
 | [0042-trapping-rain-water](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0152-maximum-product-subarray) |
 ## Stack
 |  |
@@ -198,4 +200,8 @@ Goals
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0020-valid-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Milindverma24/DSA_JAVA_PREP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 <!---LeetCode Topics End-->
